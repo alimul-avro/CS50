@@ -1,4 +1,16 @@
-# GitHub Dark Theme (CS50 Style)
+<h1 align="center">🎨 CS50 Workspace &amp; VS Code Dark Theme</h1>
+
+<p align="center">
+  <strong>CS50-style GitHub Dark theme configuration for VS Code</strong><br />
+  Clean syntax contrast tailored for C, Python, and CS50 coursework
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Editor-VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Theme-CS50%20GitHub%20Dark-1e293b?style=for-the-badge" alt="CS50 Dark Theme" />
+</p>
+
+---
 
 This setting makes the **GitHub Dark theme** in VS Code look exactly like the **CS50 IDE** version.  
 Simply paste the configuration below into your VS Code settings.
